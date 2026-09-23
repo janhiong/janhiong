@@ -4,7 +4,10 @@ I’m a builder who believes clean code and thoughtful data go hand in hand. I l
 
 Fun fact: I do my best coding outdoors. Growing up in the mountains gave me a deep love for nature, and I’ve found that a bit of fresh air helps me think clearer and code smarter. Sometimes, the best bug fixes happen under a tree.
 
-## I have contributed to ...
+## Previously, I've worked as ...
+- Microsoft, Software Engineer Intern (Jun 2026 - Sep 2026)
+- Tesla, Software Engineer Intern (Jan 2026 - Jun 2026)
+- SAP, Software Engineer Intern (Sep 2025 - Jan 2026)
 - Social NLP Lab, Drexel University (Sep 2024 - Present)
 - Panasonic North America (March 2025 - July 2025)
 - KPMG (May 2024 - August 2024)
