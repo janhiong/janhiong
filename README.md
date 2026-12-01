@@ -6,8 +6,6 @@ Fun fact: I do my best coding outdoors. Growing up in the mountains gave me a de
 
 ## Previously, I've worked as ...
 - Microsoft, Software Engineer Intern (Jun 2026 - Sep 2026)
-- Tesla, Software Engineer Intern (Jan 2026 - Jun 2026)
-- SAP, Software Engineer Intern (Sep 2025 - Jan 2026)
 - Social NLP Lab, Drexel University (Sep 2024 - Present)
 - Panasonic North America (March 2025 - July 2025)
 - KPMG (May 2024 - August 2024)
